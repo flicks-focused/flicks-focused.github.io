@@ -1,0 +1,86 @@
+.shard-image {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 4 / 5;
+  filter: drop-shadow(0 30px 60px rgba(90, 70, 30, 0.18));
+}
+
+.shard-image svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.shard-image__shard {
+  transform-box: view-box;
+  transform-origin: 50% 50%;
+  transform: translate(var(--dx), var(--dy)) rotate(var(--rot));
+  opacity: 0;
+  transition:
+    transform 1.4s cubic-bezier(0.2, 0.9, 0.2, 1) var(--delay),
+    opacity 0.9s ease var(--delay);
+}
+
+.shard-image[data-in] .shard-image__shard {
+  transform: none;
+  opacity: 1;
+}
+
+.seam {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  height: 60px;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+.seam svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+/* gold cracks draw themselves in along the break */
+.crack-reveal {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 1.3s cubic-bezier(0.6, 0, 0.2, 1) var(--delay, 0ms);
+}
+
+.shard-image[data-in] .crack-reveal,
+.seam[data-in] .crack-reveal,
+.crack[data-in] .crack-reveal {
+  stroke-dashoffset: 0;
+}
+
+.seam .crack-reveal {
+  transition-duration: 2.2s;
+}
+
+.crack {
+  display: block;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.9s ease var(--delay),
+    transform 1s cubic-bezier(0.2, 0.9, 0.2, 1) var(--delay);
+}
+
+.reveal[data-in] {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shard-image__shard,
+  .crack-reveal,
+  .reveal {
+    transition: none;
+  }
+}

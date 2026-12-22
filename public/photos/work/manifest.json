@@ -1,0 +1,475 @@
+{
+ "prom-garden": {
+  "title": "Prom, Garden Hour",
+  "cam": "Canon EOS R7",
+  "photos": [
+   {
+    "src": "prom-garden-01.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-garden-02.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-garden-03.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-garden-04.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-garden-05.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-garden-06.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-garden-07.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-garden-08.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-garden-09.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-garden-10.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-garden-11.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-garden-12.jpg",
+    "w": 6960,
+    "h": 4640
+   }
+  ]
+ },
+ "prom-blue": {
+  "title": "Prom, Blue Hour",
+  "cam": "Canon EOS R7",
+  "photos": [
+   {
+    "src": "prom-blue-01.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-blue-02.jpg",
+    "w": 4640,
+    "h": 6960
+   },
+   {
+    "src": "prom-blue-03.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-blue-04.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-blue-05.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-blue-06.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-blue-07.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-blue-08.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-blue-09.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-blue-10.jpg",
+    "w": 6960,
+    "h": 4640
+   }
+  ]
+ },
+ "golden": {
+  "title": "Golden Hour Portraits",
+  "cam": "Canon EOS Rebel T3i",
+  "photos": [
+   {
+    "src": "golden-01.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "golden-02.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "golden-03.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "golden-04.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "golden-05.jpg",
+    "w": 3456,
+    "h": 5184
+   },
+   {
+    "src": "golden-06.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "golden-07.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "golden-08.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "golden-09.jpg",
+    "w": 3456,
+    "h": 5184
+   }
+  ]
+ },
+ "football": {
+  "title": "Cardinals Football, Media Day",
+  "cam": "Canon EOS Rebel T3i",
+  "photos": [
+   {
+    "src": "football-01.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "football-02.jpg",
+    "w": 3456,
+    "h": 5184
+   },
+   {
+    "src": "football-03.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "football-04.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "football-05.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "football-06.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "football-07.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "football-08.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "football-09.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "football-10.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "football-11.jpg",
+    "w": 5184,
+    "h": 3456
+   }
+  ]
+ },
+ "cars": {
+  "title": "Night Meet",
+  "cam": "Canon EOS R7",
+  "photos": [
+   {
+    "src": "cars-01.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "cars-02.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "cars-03.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "cars-04.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "cars-05.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "cars-06.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "cars-07.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "cars-08.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "cars-09.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "cars-10.jpg",
+    "w": 5184,
+    "h": 3456
+   }
+  ]
+ },
+ "skillsusa": {
+  "title": "SkillsUSA State, Behind the Lens",
+  "cam": "Canon EOS Rebel T3i",
+  "photos": [
+   {
+    "src": "skillsusa-01.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "skillsusa-02.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "skillsusa-03.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "skillsusa-04.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "skillsusa-05.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "skillsusa-06.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "skillsusa-07.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "skillsusa-08.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "skillsusa-09.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "skillsusa-10.jpg",
+    "w": 5184,
+    "h": 3456
+   }
+  ]
+ },
+ "travel": {
+  "title": "West Coast",
+  "cam": "Canon EOS 90D",
+  "photos": [
+   {
+    "src": "travel-01.jpg",
+    "w": 6960,
+    "h": 3904
+   },
+   {
+    "src": "travel-02.jpg",
+    "w": 6960,
+    "h": 3904
+   },
+   {
+    "src": "travel-03.jpg",
+    "w": 6960,
+    "h": 3904
+   },
+   {
+    "src": "travel-04.jpg",
+    "w": 6960,
+    "h": 3904
+   },
+   {
+    "src": "travel-05.jpg",
+    "w": 6960,
+    "h": 3904
+   },
+   {
+    "src": "travel-06.jpg",
+    "w": 3904,
+    "h": 6960
+   },
+   {
+    "src": "travel-07.jpg",
+    "w": 6960,
+    "h": 3904
+   },
+   {
+    "src": "travel-08.jpg",
+    "w": 6960,
+    "h": 3904
+   }
+  ]
+ },
+ "stories": {
+  "title": "Small Stories",
+  "cam": "Canon EOS Rebel T3i",
+  "photos": [
+   {
+    "src": "stories-01.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "stories-02.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "stories-03.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "stories-04.jpg",
+    "w": 3456,
+    "h": 5184
+   },
+   {
+    "src": "stories-05.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "stories-06.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "stories-07.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "stories-08.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "stories-09.jpg",
+    "w": 3456,
+    "h": 5184
+   },
+   {
+    "src": "stories-10.jpg",
+    "w": 3456,
+    "h": 5184
+   },
+   {
+    "src": "stories-11.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "stories-12.jpg",
+    "w": 3456,
+    "h": 5184
+   },
+   {
+    "src": "stories-13.jpg",
+    "w": 3456,
+    "h": 5184
+   },
+   {
+    "src": "stories-14.jpg",
+    "w": 6000,
+    "h": 4000
+   },
+   {
+    "src": "stories-15.jpg",
+    "w": 5184,
+    "h": 3456
+   }
+  ]
+ }
+}
