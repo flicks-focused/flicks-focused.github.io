@@ -122,8 +122,12 @@ export const FEATURE = {
 const SET_NOTES = {
   'prom-garden': 'Garden light, stone archways and a lot of bouquets. Group, couple and solo portraits before prom.',
   'prom-blue': 'A lakeside session that ran from golden hour into blue hour and past dark, chasing the last of the light.',
+  'prom-door': 'Front-step portraits before the dance: corsages, boutonnieres and the whole group lined up at the door.',
+  'prom-night': 'A lakeside prom session shot from blue hour into full dark, lit by flash and string lights.',
   golden: 'One portrait session, one field, one setting sun. Backlight, flare and real smiles.',
   football: 'Media day with Cardinals football: drills, huddles and the quiet looks between reps.',
+  'football-camp': 'Summer camp at the new Cardinals stadium: team talks, drills and the reps nobody sees.',
+  friday: 'Game-night edits from the sideline: celebrations, black-and-white portraits and the fans.',
   cars: 'A night car meet lit almost entirely by headlights, plus a gas-station series of a classic Bronco.',
   skillsusa: 'Behind the lens at the SkillsUSA Texas state conference: camera crews, stage light and the people in between.',
   travel: 'Yosemite, Big Sur and the Pacific coast on the 90D.',

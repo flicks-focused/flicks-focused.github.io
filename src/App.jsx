@@ -284,9 +284,16 @@ const Photos = () => {
   const setIndex = useCallback(index => setOpen(value => (value ? { ...value, index } : value)), []);
   return (
     <section className="section photos" id="photos">
-      <SectionHead index="IV." kicker="Photography" title={<>Eight sets, <em>one</em> eye</>}>
+      <SectionHead index="IV." kicker="Photography" title={<>Twelve sets, <em>one</em> eye</>}>
         Proms, portraits, sports, night meets and the road. Click any frame to view it full size.
       </SectionHead>
+      <nav className="set-jump" aria-label="Photo sets">
+        {PHOTO_SETS.map(set => (
+          <a key={set.id} href={`#set-${set.id}`}>
+            <span className="gold-text">{set.num}</span> {set.title}
+          </a>
+        ))}
+      </nav>
       {PHOTO_SETS.map(set => (
         <article className="project photo-set" key={set.id} id={`set-${set.id}`}>
           <Reveal className="project__head">

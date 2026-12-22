@@ -121,6 +121,138 @@
    }
   ]
  },
+ "prom-door": {
+  "title": "Prom, Front Door",
+  "cam": "Canon EOS R7",
+  "photos": [
+   {
+    "src": "prom-door-01.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-door-02.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-door-03.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-door-04.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-door-05.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-door-06.jpg",
+    "w": 4640,
+    "h": 6960
+   },
+   {
+    "src": "prom-door-07.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-door-08.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-door-09.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-door-10.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-door-11.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-door-12.jpg",
+    "w": 6960,
+    "h": 4640
+   }
+  ]
+ },
+ "prom-night": {
+  "title": "Prom, After Dark",
+  "cam": "Canon EOS R7",
+  "photos": [
+   {
+    "src": "prom-night-01.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-night-02.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-night-03.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-night-04.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-night-05.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-night-06.jpg",
+    "w": 4640,
+    "h": 6960
+   },
+   {
+    "src": "prom-night-07.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-night-08.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-night-09.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-night-10.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-night-11.jpg",
+    "w": 6960,
+    "h": 4640
+   },
+   {
+    "src": "prom-night-12.jpg",
+    "w": 6960,
+    "h": 4640
+   }
+  ]
+ },
  "golden": {
   "title": "Golden Hour Portraits",
   "cam": "Canon EOS Rebel T3i",
@@ -233,6 +365,148 @@
    }
   ]
  },
+ "football-camp": {
+  "title": "Cardinals Football, Summer Camp",
+  "cam": "Canon EOS R7",
+  "photos": [
+   {
+    "src": "football-camp-01.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "football-camp-02.jpg",
+    "w": 3456,
+    "h": 5184
+   },
+   {
+    "src": "football-camp-03.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "football-camp-04.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "football-camp-05.jpg",
+    "w": 3456,
+    "h": 5184
+   },
+   {
+    "src": "football-camp-06.jpg",
+    "w": 3456,
+    "h": 5184
+   },
+   {
+    "src": "football-camp-07.jpg",
+    "w": 3456,
+    "h": 5184
+   },
+   {
+    "src": "football-camp-08.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "football-camp-09.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "football-camp-10.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "football-camp-11.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "football-camp-12.jpg",
+    "w": 5184,
+    "h": 3456
+   }
+  ]
+ },
+ "friday": {
+  "title": "Cardinals Football, Friday Nights",
+  "cam": "Canon EOS R7",
+  "photos": [
+   {
+    "src": "friday-01.jpg",
+    "w": 2048,
+    "h": 1365
+   },
+   {
+    "src": "friday-02.jpg",
+    "w": 2048,
+    "h": 1365
+   },
+   {
+    "src": "friday-03.jpg",
+    "w": 2048,
+    "h": 1365
+   },
+   {
+    "src": "friday-04.jpg",
+    "w": 2048,
+    "h": 1365
+   },
+   {
+    "src": "friday-05.jpg",
+    "w": 2048,
+    "h": 1365
+   },
+   {
+    "src": "friday-06.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "src": "friday-07.jpg",
+    "w": 1080,
+    "h": 1920
+   },
+   {
+    "src": "friday-08.jpg",
+    "w": 1080,
+    "h": 1920
+   },
+   {
+    "src": "friday-09.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "src": "friday-10.jpg",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "src": "friday-11.jpg",
+    "w": 3456,
+    "h": 4663
+   },
+   {
+    "src": "friday-12.jpg",
+    "w": 3456,
+    "h": 4663
+   },
+   {
+    "src": "friday-13.jpg",
+    "w": 3456,
+    "h": 4663
+   },
+   {
+    "src": "friday-14.jpg",
+    "w": 3456,
+    "h": 4663
+   }
+  ]
+ },
  "cars": {
   "title": "Night Meet",
   "cam": "Canon EOS R7",
@@ -286,6 +560,11 @@
     "src": "cars-10.jpg",
     "w": 5184,
     "h": 3456
+   },
+   {
+    "src": "cars-11.jpg",
+    "w": 4032,
+    "h": 3024
    }
   ]
  },
@@ -467,6 +746,21 @@
    },
    {
     "src": "stories-15.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "stories-16.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "stories-17.jpg",
+    "w": 5184,
+    "h": 3456
+   },
+   {
+    "src": "stories-18.jpg",
     "w": 5184,
     "h": 3456
    }

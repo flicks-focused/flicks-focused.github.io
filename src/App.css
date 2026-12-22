@@ -1638,3 +1638,32 @@ a {
     animation: none;
   }
 }
+
+/* jump row for the photo sets */
+.set-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  margin: -12px 0 clamp(36px, 5vw, 60px);
+}
+
+.set-jump a {
+  padding: 8px 14px;
+  border: 1px solid rgba(180, 138, 44, 0.35);
+  border-radius: 999px;
+  font-size: 13px;
+  color: var(--ink, #1d1a15);
+  text-decoration: none;
+  background: rgba(253, 251, 246, 0.7);
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.set-jump a:hover,
+.set-jump a:focus-visible {
+  border-color: #b48a2c;
+  background: #fff;
+}
+
+.photo-set {
+  scroll-margin-top: 90px;
+}
